@@ -1,0 +1,924 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex,nofollow">
+    <title>Para mamá ❤️</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Montserrat:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --gold: #e8c58a;
+            --cream: #fff3dc;
+        }
+
+        body {
+            background: #080f20;
+            color: var(--cream);
+            font-family: 'Montserrat', sans-serif;
+            overflow-x: hidden;
+        }
+
+        .background {
+            position: fixed;
+            inset: 0;
+            background: radial-gradient(
+                ellipse at 50% 80%,
+                #293952 0%,
+                #111f37 45%,
+                #060d1d 100%
+            );
+            z-index: -3;
+        }
+
+        #stars {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        .star {
+            position: absolute;
+            background: #ffe4ae;
+            border-radius: 50%;
+            animation: twinkle 3s infinite alternate;
+        }
+
+        @keyframes twinkle {
+            from {
+                opacity: .15;
+                transform: scale(.7);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1.3);
+            }
+        }
+
+        .border {
+            position: fixed;
+            inset: 14px;
+            border: 1px solid #e8c58a55;
+            outline: 1px solid #e8c58a20;
+            outline-offset: 5px;
+            pointer-events: none;
+            z-index: 20;
+        }
+
+        .corner {
+            position: absolute;
+            color: var(--gold);
+            font-size: 24px;
+            line-height: 1;
+        }
+
+        .tl { top: -12px; left: -10px; }
+        .tr { top: -12px; right: -10px; }
+        .bl { bottom: -12px; left: -10px; }
+        .br { bottom: -12px; right: -10px; }
+
+        section {
+            min-height: 100vh;
+            min-height: 100svh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 55px 28px;
+            position: relative;
+        }
+
+        .moon {
+            width: 100px;
+            margin-bottom: 30px;
+            filter: drop-shadow(0 0 25px #e8c58a55);
+            animation: float 5s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .label {
+            color: var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            font-size: 11px;
+            font-weight: 500;
+            line-height: 2;
+        }
+
+        h1, h2 {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-weight: 400;
+            line-height: 1.05;
+        }
+
+        h1 {
+            font-size: clamp(58px, 10vw, 110px);
+            margin: 22px 0;
+        }
+
+        h2 {
+            font-size: clamp(45px, 8vw, 86px);
+            margin: 18px 0;
+        }
+
+        em {
+            color: var(--gold);
+        }
+
+        .divider {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 16px;
+            color: var(--gold);
+            margin: 22px 0;
+        }
+
+        .divider::before,
+        .divider::after {
+            content: "";
+            height: 1px;
+            width: 65px;
+            background: linear-gradient(
+                to right,
+                transparent,
+                var(--gold)
+            );
+        }
+
+        .divider::after {
+            transform: rotate(180deg);
+        }
+
+        .message {
+            max-width: 480px;
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-size: clamp(22px, 3vw, 27px);
+            font-weight: 400;
+            line-height: 1.5;
+            color: #f3eadc;
+            text-wrap: balance;
+        }
+
+        .open-button {
+            margin-top: 40px;
+            padding: 19px 36px;
+            background: linear-gradient(120deg, #f8dfaf, #d6aa66);
+            border: none;
+            border-radius: 50px;
+            color: #111d32;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            transition: all .4s ease;
+            box-shadow: 0 8px 40px #d6aa6630;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .open-button:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 50px #d6aa6655;
+        }
+
+        .open-button::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 60%;
+            height: 100%;
+            background: linear-gradient(
+                90deg,
+                transparent,
+                #ffffff60,
+                transparent
+            );
+            transform: skewX(-25deg);
+            animation: shine 4s infinite;
+        }
+
+        @keyframes shine {
+            0%, 40% { left: -100%; }
+            80%, 100% { left: 150%; }
+        }
+
+        .signature {
+            font-family: 'Great Vibes', cursive;
+            font-size: 42px;
+            color: var(--gold);
+            margin-top: 26px;
+        }
+
+        .intro {
+            animation: appear 1.5s ease both;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        @keyframes appear {
+            from {
+                opacity: 0;
+                transform: translateY(25px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-out {
+            animation: disappear .7s ease forwards;
+        }
+
+        @keyframes disappear {
+            to {
+                opacity: 0;
+                transform: scale(1.06);
+            }
+        }
+
+        #surprise {
+            display: none;
+        }
+
+        #surprise.active {
+            display: block;
+            animation: appear 1.2s ease both;
+        }
+
+        .destination {
+            padding-bottom: 65px;
+        }
+
+        .palace {
+            width: min(390px, 90%);
+            margin: 15px auto 25px;
+            color: var(--gold);
+            filter: drop-shadow(0 0 16px #e8c58a25);
+        }
+
+        .place {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-size: 29px;
+            color: var(--gold);
+            letter-spacing: 2px;
+            margin-bottom: 15px;
+        }
+
+        .subtitle {
+            font-size: 13px;
+            font-weight: 300;
+            line-height: 1.9;
+            max-width: 460px;
+            color: #e4e6ed;
+        }
+
+        .scroll {
+            margin-top: 40px;
+            color: var(--gold);
+            font-size: 10px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            cursor: pointer;
+            background: transparent;
+            border: none;
+            font-family: inherit;
+        }
+
+        .arrow {
+            display: block;
+            margin-top: 12px;
+            font-size: 24px;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(8px); }
+        }
+
+        .experiences {
+            min-height: auto;
+            padding-top: 70px;
+            padding-bottom: 90px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            max-width: 1000px;
+            width: 100%;
+            margin-top: 40px;
+        }
+
+        .card {
+            padding: 38px 23px;
+            border: 1px solid #e8c58a45;
+            background: linear-gradient(
+                145deg,
+                #ffffff08,
+                #ffffff02
+            );
+            border-radius: 150px 150px 12px 12px;
+            transition: transform .5s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        .card svg {
+            width: 55px;
+            height: 55px;
+            stroke: var(--gold);
+            stroke-width: 1.2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+            fill: none;
+            margin: 15px 0 20px;
+        }
+
+        .number {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-size: 18px;
+            color: var(--gold);
+            letter-spacing: 4px;
+        }
+
+        .card h3 {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-size: 31px;
+            font-weight: 600;
+            margin-bottom: 14px;
+        }
+
+        .card p {
+            font-size: 13px;
+            line-height: 1.9;
+            font-weight: 300;
+            color: #d3d9e3;
+        }
+
+        .letter {
+            min-height: 85vh;
+            min-height: 85svh;
+            padding-bottom: 100px;
+        }
+
+        .letter-content {
+            max-width: 560px;
+        }
+
+        .letter p {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-size: 24px;
+            line-height: 1.55;
+            margin-bottom: 20px;
+            text-wrap: balance;
+        }
+
+        .heart {
+            font-size: 40px;
+            color: var(--gold);
+            animation: heartbeat 2s infinite;
+            margin-bottom: 15px;
+        }
+
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.15); }
+        }
+
+        .restart {
+            margin-top: 45px;
+            background: none;
+            border: none;
+            color: var(--gold);
+            font-family: inherit;
+            font-size: 11px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            cursor: pointer;
+            padding: 15px;
+        }
+
+        .particle {
+            position: fixed;
+            pointer-events: none;
+            z-index: 50;
+            color: var(--gold);
+            animation: explode 2s ease-out forwards;
+        }
+
+        @keyframes explode {
+            0% {
+                opacity: 1;
+                transform: translate(0,0) scale(1);
+            }
+            100% {
+                opacity: 0;
+                transform: translate(var(--x),var(--y))
+                           rotate(240deg) scale(.3);
+            }
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 1s ease, transform 1s ease;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        @media (max-width: 700px) {
+            .cards {
+                grid-template-columns: 1fr;
+                max-width: 340px;
+                gap: 28px;
+            }
+
+            .card {
+                padding: 30px 28px;
+            }
+
+            .label {
+                font-size: 10px;
+                letter-spacing: 3px;
+            }
+
+            .moon {
+                width: 85px;
+            }
+
+            .signature {
+                font-size: 38px;
+            }
+
+            .letter p {
+                font-size: 22px;
+            }
+
+            .border {
+                inset: 10px;
+            }
+
+            .open-button {
+                padding: 18px 29px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                animation: none !important;
+                transition: none !important;
+            }
+
+            .reveal {
+                opacity: 1;
+                transform: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="background"></div>
+    <div id="stars" aria-hidden="true"></div>
+
+    <div class="border" aria-hidden="true">
+        <span class="corner tl">✧</span>
+        <span class="corner tr">✧</span>
+        <span class="corner bl">✧</span>
+        <span class="corner br">✧</span>
+    </div>
+
+    <!-- PORTADA -->
+
+    <section id="cover">
+        <div class="intro">
+
+            <svg class="moon" viewBox="0 0 100 90">
+                <path fill="#e8c58a"
+                    d="M56 5A39 39 0 1 0 88 55
+                    A35 35 0 0 1 56 5"/>
+                <path fill="#ffebba"
+                    d="M72 12Q73 27 84 28
+                    Q73 29 72 44Q71 29 60 28
+                    Q71 27 72 12"/>
+                <path fill="#ffebba"
+                    d="M92 3L94 10L100 12L94 14
+                    L92 21L90 14L84 12L90 10Z"/>
+            </svg>
+
+            <div class="label">Feliz Navidad, Olga</div>
+
+            <h1>Para ti,<br><em>mamá</em></h1>
+
+            <div class="divider">✦</div>
+
+            <p class="message">
+                Siempre estás pendiente de todos.
+                Siempre encuentras tiempo para nosotros.
+                <br><br>
+                Esta vez, quiero que ese tiempo sea para ti.
+            </p>
+
+            <button class="open-button" onclick="openGift()">
+                <svg width="23" height="23"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5">
+                    <path d="M2 7h20v4H2zM4 11v10h16V11
+                    M12 7v14M12 7C1 8 5-4 12 7
+                    C19-4 23 8 12 7Z"/>
+                </svg>
+                Descubre tu regalo
+            </button>
+
+        </div>
+    </section>
+
+    <!-- SORPRESA -->
+
+    <main id="surprise">
+
+        <section class="destination">
+
+            <div class="label">Tu próxima escapada</div>
+
+            <h2>Una noche<br>mágica en <em>Toledo</em></h2>
+
+            <svg class="palace" viewBox="0 0 360 180"
+                fill="none" stroke="currentColor"
+                stroke-width="1.2" stroke-linecap="round"
+                stroke-linejoin="round">
+
+                <path d="M10 160H350M30 166H330M60 172H300"/>
+
+                <path d="M125 160V85
+                    Q125 55 180 25
+                    Q235 55 235 85V160"/>
+
+                <path d="M135 160V90
+                    Q135 65 180 37
+                    Q225 65 225 90V160"/>
+
+                <path d="M155 160V110
+                    Q155 90 180 76
+                    Q205 90 205 110V160"/>
+
+                <path d="M180 25V9M175 15H185"/>
+
+                <path d="M45 160V55H75V160
+                    M40 55H80M40 49H80
+                    M45 49Q45 32 60 21
+                    Q75 32 75 49M60 21V10"/>
+
+                <path d="M285 160V55H315V160
+                    M280 55H320M280 49H320
+                    M285 49Q285 32 300 21
+                    Q315 32 315 49M300 21V10"/>
+
+                <path d="M75 160V100
+                    Q75 80 100 66
+                    Q125 80 125 100M235 160V100
+                    Q235 80 260 66
+                    Q285 80 285 100"/>
+
+                <path d="M88 160V118
+                    Q88 105 100 100
+                    Q112 105 112 118V160
+                    M248 160V118
+                    Q248 105 260 100
+                    Q272 105 272 118V160"/>
+
+                <path d="M52 75H68M52 85H68
+                    M292 75H308M292 85H308"/>
+
+                <path d="M20 160V125Q20 110 45 100
+                    M315 100Q340 110 340 125V160"/>
+
+                <g fill="#e8c58a" stroke="none">
+                    <path d="M105 15L107 22L114 24L107 26
+                        L105 33L103 26L96 24L103 22Z"/>
+                    <path d="M250 21L252 28L259 30L252 32
+                        L250 39L248 32L241 30L248 28Z"/>
+                    <circle cx="142" cy="21" r="2"/>
+                    <circle cx="220" cy="13" r="1.5"/>
+                    <circle cx="25" cy="70" r="2"/>
+                    <circle cx="332" cy="63" r="2"/>
+                </g>
+
+            </svg>
+
+            <div class="place">Medina Mudéjar</div>
+
+            <div class="divider">✦</div>
+
+            <p class="subtitle">
+                Entre las calles del casco histórico de Toledo
+                te espera un lugar donde olvidarte del reloj,
+                desconectar de la rutina y disfrutar de un
+                merecido descanso.
+            </p>
+
+            <button class="scroll"
+                onclick="document.getElementById('experiences')
+                .scrollIntoView({behavior:'smooth'})">
+                Descubre todo lo que te espera
+                <span class="arrow">↓</span>
+            </button>
+
+        </section>
+
+        <!-- EXPERIENCIAS -->
+
+        <section class="experiences" id="experiences">
+
+            <div class="label reveal">Preparado con cariño</div>
+
+            <h2 class="reveal">Tu <em>regalo</em></h2>
+
+            <div class="divider reveal">✦</div>
+
+            <div class="cards">
+
+                <article class="card reveal">
+
+                    <div class="number">01</div>
+
+                    <svg viewBox="0 0 48 48">
+                        <path d="M5 40V15Q24-3 43 15V40"/>
+                        <path d="M5 33H43M11 33V24H37V33"/>
+                        <path d="M14 24V19H22V24
+                            M26 24V19H34V24"/>
+                        <path d="M11 38V33M37 38V33"/>
+                    </svg>
+
+                    <h3>Una noche de hotel</h3>
+
+                    <p>
+                        Una escapada para perderte por las
+                        calles de Toledo, disfrutar de la ciudad
+                        y despertar sin prisas.
+                    </p>
+
+                </article>
+
+                <article class="card reveal">
+
+                    <div class="number">02</div>
+
+                    <svg viewBox="0 0 48 48">
+                        <path d="M8 27V19Q8 10 24 3
+                            Q40 10 40 19V27"/>
+                        <path d="M3 32Q8 27 14 32
+                            T25 32T36 32T45 32"/>
+                        <path d="M3 40Q8 35 14 40
+                            T25 40T36 40T45 40"/>
+                        <path d="M24 24V13M19 18H29"/>
+                    </svg>
+
+                    <h3>Baños árabes</h3>
+
+                    <p>
+                        Sumérgete en aguas a diferentes
+                        temperaturas, disfruta del baño turco
+                        y déjate envolver por la tranquilidad
+                        de Medina Mudéjar.
+                    </p>
+
+                </article>
+
+                <article class="card reveal">
+
+                    <div class="number">03</div>
+
+                    <svg viewBox="0 0 48 48">
+                        <path d="M24 39Q5 39 3 19
+                            Q21 19 24 39
+                            Q27 19 45 19Q43 39 24 39Z"/>
+                        <path d="M16 23Q15 14 24 5
+                            Q33 14 32 23"/>
+                        <path d="M8 44H40"/>
+                        <path d="M24 39V22"/>
+                    </svg>
+
+                    <h3>Masaje relajante</h3>
+
+                    <p>
+                        Un momento para cerrar los ojos,
+                        liberar tensiones y dejar que,
+                        por una vez, sean otros quienes
+                        cuiden de ti.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- DEDICATORIA FINAL -->
+
+        <section class="letter">
+
+            <div class="letter-content reveal">
+
+                <div class="heart">♡</div>
+
+                <h2>Gracias, <em>mamá</em></h2>
+
+                <div class="divider">✦</div>
+
+                <p>
+                    Sé que muchas veces antepones nuestra
+                    felicidad a la tuya y que haces muchísimo
+                    por nosotros sin esperar nada a cambio.
+                </p>
+
+                <p>
+                    Y aunque seguramente no te lo diga
+                    tantas veces como debería, valoro muchísimo
+                    todo lo que haces por mí.
+                </p>
+
+                <p>
+                    Me hace especial ilusión poder regalarte
+                    algo así y que disfrutes de un poquito
+                    de todo lo que te mereces.
+                </p>
+
+                <p>
+                    Disfruta, descansa y olvídate de todo
+                    durante estos días.
+                </p>
+
+                <p><em>Te quiero muchísimo, mamá.</em></p>
+
+                <div class="signature">
+                    Con todo mi cariño,<br>
+                    Asier
+                </div>
+
+                <div class="divider">✦</div>
+
+                <div class="label">Feliz Navidad 2026</div>
+
+                <button class="restart" onclick="location.reload()">
+                    ↺ Volver a empezar
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script>
+
+        // Cielo estrellado
+
+        const stars = document.getElementById('stars');
+
+        for (let i = 0; i < 160; i++) {
+
+            const star = document.createElement('span');
+
+            star.className = 'star';
+
+            const size = Math.random() * 2.5 + 0.5;
+
+            star.style.width = size + 'px';
+            star.style.height = size + 'px';
+            star.style.left = Math.random() * 100 + '%';
+            star.style.top = Math.random() * 100 + '%';
+
+            star.style.animationDelay =
+                -Math.random() * 5 + 's';
+
+            star.style.animationDuration =
+                Math.random() * 3 + 2 + 's';
+
+            stars.appendChild(star);
+        }
+
+        // Destellos dorados al abrir el regalo
+
+        function createParticles() {
+
+            for (let i = 0; i < 55; i++) {
+
+                const particle = document.createElement('span');
+
+                particle.className = 'particle';
+                particle.textContent =
+                    Math.random() > 0.5 ? '✦' : '✧';
+
+                particle.style.left = '50%';
+                particle.style.top = '50%';
+
+                particle.style.fontSize =
+                    Math.random() * 20 + 8 + 'px';
+
+                particle.style.setProperty(
+                    '--x',
+                    (Math.random() - 0.5) * innerWidth + 'px'
+                );
+
+                particle.style.setProperty(
+                    '--y',
+                    (Math.random() - 0.5) * innerHeight + 'px'
+                );
+
+                document.body.appendChild(particle);
+
+                setTimeout(() => particle.remove(), 2100);
+            }
+        }
+
+        // Abrir el regalo
+
+        function openGift() {
+
+            const cover = document.getElementById('cover');
+            const surprise = document.getElementById('surprise');
+
+            cover.querySelector('button').disabled = true;
+
+            createParticles();
+
+            cover.classList.add('fade-out');
+
+            setTimeout(() => {
+
+                cover.style.display = 'none';
+                surprise.classList.add('active');
+
+                window.scrollTo(0, 0);
+
+            }, 700);
+        }
+
+        // Animaciones al desplazarse
+
+        if ('IntersectionObserver' in window) {
+
+            const observer = new IntersectionObserver(
+                entries => {
+
+                    entries.forEach(entry => {
+
+                        if (entry.isIntersecting) {
+
+                            entry.target.classList.add('visible');
+                            observer.unobserve(entry.target);
+
+                        }
+
+                    });
+
+                },
+                { threshold: 0.12 }
+            );
+
+            document.querySelectorAll('.reveal')
+                .forEach(element => observer.observe(element));
+
+        } else {
+
+            document.querySelectorAll('.reveal')
+                .forEach(element => element.classList.add('visible'));
+
+        }
+
+    </script>
+
+</body>
+</html>
